@@ -1,0 +1,199 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* body{
+    background-color: red;
+} */
+.hero-nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+.hero-nav :first-child{
+    font-size: 10px; 
+    font-weight: 100px;
+    color: rgb(40, 39, 39);
+}
+.hero-nav :nth-child(2){
+    font-size: 10px; 
+    font-weight: 100px;
+    color: rgb(40, 39, 39);
+}
+.first{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+.first :first-child{
+    font-size: 28px;
+}
+.first :nth-child(2){
+    font-size: 28px;
+}
+.second{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+.second li{
+    font-size: 14px; 
+    font-weight: 100px;
+}
+nav{
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 95vw;
+    margin: auto;
+
+}
+.third button{
+    padding: 8px;
+    color: white;
+    font-weight: 20px;
+    background-color: #232D25;
+    border: 1px;
+    border-radius: 5px;
+    border-color: #232D25;
+}
+.section-one{
+  max-width: 95vw;
+    margin: auto;
+}
+.hero {
+   width: 100%;
+   height: auto;
+   display: block;
+    background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url("Forest clearing at dusk.png") center / cover no-repeat;
+    width: 100%;
+    min-height: 600px;
+    border-radius: 5px;
+}
+.inside-hero{
+    color : white;
+    width: 330px;
+    position: relative;
+    top: 160px;
+    left: 90px;
+}
+.inside-hero :first-child{
+    font-size: 10px;
+}
+.inside-hero :nth-child(2){
+    font-size: 50px;
+    font-weight: 500;
+}
+.inside-hero :nth-child(3){
+    font-size: 50px;
+    font-weight: 500;
+}
+.inside-hero :nth-child(4){
+    font-size: 12px;
+    line-height: 1.5em;
+    margin-top: 10px;
+   
+}
+.inside-hero :nth-child(5){
+    font-size: 10px;
+    margin-top: 20px;
+}
+.inside-hero :nth-child(5) button{
+     height: 40px;
+    width: 60%;
+    background-color: #F2DDBD;
+    color:black;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* section 2 */
+
+.section-two{
+    background-color: #EFE9DD;
+    min-height: 650px;
+    width: 100%;
+    display: flex;
+}
+.l-div{
+    width: 55%;
+     display: flex;
+     justify-content: center;
+     align-items: end;
+     flex-direction: column;
+}
+.l-div-img{
+     width:90%;
+     height: 70%;
+     border-radius: 5px;
+     background: url("Oak and linen cabin interior.png") center / cover no-repeat;
+}
+.l-div-two{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px;
+    font-size: 10px;
+     width:90%;
+     height: 20px;
+}
+.r-div{
+    width: 45%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.r-div-fc{
+    width: 30%;
+    height: 40%;
+    margin-left: 100px;
+}
+/* section 3 */
+.section-three{
+    background-color: #26382E;
+    min-height: 650px;
+    width: 100%;
+    display: flex;
+}
+.r-div2{
+    width: 60%;
+     display: flex;
+     justify-content: start;
+     align-items: center;
+}
+.r-div-img{
+     width:90%;
+     height: 70%;
+     border-radius: 5px;
+     background: url("Morning on a Catskills lake.png") center / cover no-repeat;
+}
+.l-div2{
+    width: 45%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.l-div-fc2{
+    width: 40%;
+    height: 40%;
+    margin-left: 100px;
+}
+.f-ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.f-ul li{
+    font-size: 14px;
+}
